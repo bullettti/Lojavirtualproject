@@ -1,0 +1,217 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+/* Container principal */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em 1em;
+  gap: 2em;
+}
+
+/* Título */
+.card-produto-nome {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1c1c1c;
+  text-align: center;
+  margin-bottom: 0.5em;
+}
+
+/* Grade de produtos responsiva */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2em;
+  justify-content: center;
+  width: 100%;
+  max-width: 1300px;
+  padding: 1em;
+}
+
+/* Card do produto */
+.card-produto-container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-produto-container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Imagem */
+.card-produto-imagem {
+  width: 100%;
+  max-width: 200px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card-produto-container:hover .card-produto-imagem {
+  transform: scale(1.05);
+}
+
+/* Descrição */
+.card-produto-descricao {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.4;
+  min-height: 60px;
+  margin-bottom: 15px;
+}
+
+/* Preço */
+.card-produto-preco {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #00796b;
+  margin-bottom: 15px;
+}
+
+/* Botão */
+.card-produto-botao {
+  background-color: #00796b;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 30px;
+  width: 100%;
+  padding: 12px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-produto-botao:hover {
+  background-color: #005f56;
+  transform: translateY(-2px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .App {
+    padding: 1em;
+  }
+
+  .produtos {
+    gap: 1.2em;
+  }
+
+  .card-produto-container {
+    padding: 20px;
+  }
+
+  .card-produto-imagem {
+    max-width: 180px;
+    height: 160px;
+  }
+
+  .card-produto-nome {
+    font-size: 22px;
+  }
+
+  .card-produto-preco {
+    font-size: 1.1rem;
+  }
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 14px 25px;
+}
+
+.header-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #00796b;
+  letter-spacing: 0.5px;
+}
+
+/* Menu de navegação */
+.nav-menu {
+  display: flex;
+  gap: 2em;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Efeito hover com linha */
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #00796b;
+  transition: width 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #00796b;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8em;
+  }
+
+  .nav-menu {
+    gap: 1.5em;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+  }
+}
