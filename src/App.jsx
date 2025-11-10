@@ -3,18 +3,7 @@ import CardProduto from "./components/CardProduto";
 function App() {
   return (
     <div className="App">
-      <header class="header">
-        <div class="header-container">
-          <div class="logo">Minha Loja</div>
-
-          <nav class="nav-menu">
-            <a href="#">Início</a>
-            <a href="#">Produtos</a>
-            <a href="#">Sobre</a>
-            <a href="#">Contato</a>
-          </nav>
-        </div>
-      </header>
+      <h1>Loja virtual</h1>
 
       <div className="produtos">
         <CardProduto
