@@ -16,7 +16,7 @@ function CardProduto({ imagem, descricao, avista, preco }) {
       <div>
         <span className="card-produto-avista">{avista}</span>
         <span className="card-produto-preco">{preco}</span>
-        <button className="card-produto-botao">Adicionar ao carinho</button>
+        <button className="card-produto-botao">Adicionar ao carrinho</button>
       </div>
     </div>
   );
